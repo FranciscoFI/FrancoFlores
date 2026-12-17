@@ -1,4 +1,4 @@
-# Franco Flores · Fotografía
+# Franco Flores · Fotografo
 
 Página principal minimalista con el mismo estilo blanco y tipografía Montserrat de la galería.
 

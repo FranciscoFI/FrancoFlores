@@ -186,7 +186,7 @@ function createCard(photo, index) {
   const image = document.createElement("img");
 
   image.src = photo.url;
-  image.alt = `Fotografía ${index + 1}`;
+  image.alt = `Fotografo ${index + 1}`;
   image.loading = "lazy";
   image.decoding = "async";
 
