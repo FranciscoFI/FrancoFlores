@@ -26,6 +26,7 @@ window.GALLERY_CONFIG = {
         "DSC07463.jpg",
         "DSC07667.jpg",
         "DSC07669.jpg",
+        "DSC07688.jpg",
         "DSC07742.jpg",
         "DSC07775.jpg",
         "DSC07849.jpg",
