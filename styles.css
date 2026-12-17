@@ -56,5 +56,6 @@ a { color:inherit; text-decoration:none; }
   .footer { padding:18px 15px; flex-wrap:wrap; }
   .footer > span:nth-child(2) { order:3; width:100%; }
 }
+.d-none {display: none;}
 
 .home-gallery-links { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; }
