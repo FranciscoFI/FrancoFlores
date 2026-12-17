@@ -35,7 +35,7 @@ let renderedCount = 0;
 let loadObserver = null;
 let lightboxHistoryEntry = false;
 
-const BATCH_SIZE = 15;
+const BATCH_SIZE = 10;
 const IMAGE_FOLDER = CONFIG.imageFolder || "images";
 console.log("CONFIG:", CONFIG);
 console.log("Ruta de prueba:", 
